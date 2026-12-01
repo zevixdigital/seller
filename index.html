@@ -75,56 +75,6 @@
       padding: 0 16px;
     }
 
-    /* Age Gate Modal */
-    .age-gate {
-      position: fixed;
-      inset: 0;
-      background: rgba(5, 8, 7, 0.94);
-      backdrop-filter: blur(8px);
-      z-index: 9999;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-    .age-gate.hidden {
-      display: none;
-    }
-    .age-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border-strong);
-      border-radius: 18px;
-      max-width: 420px;
-      width: 100%;
-      padding: 28px 24px;
-      text-align: center;
-    }
-    .age-badge {
-      display: inline-block;
-      background: var(--gold-soft);
-      color: var(--gold);
-      border: 1px solid rgba(229, 184, 105, 0.35);
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 12px;
-      border-radius: 999px;
-      letter-spacing: 0.06em;
-      margin-bottom: 14px;
-    }
-    .age-box h2 {
-      font-size: 22px;
-      margin-bottom: 10px;
-    }
-    .age-box p {
-      color: var(--text-muted);
-      font-size: 14px;
-      margin-bottom: 22px;
-    }
-    .age-actions {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
     .btn-primary {
       background: var(--emerald-btn);
       color: #fff;
@@ -290,12 +240,13 @@
       background: var(--emerald-btn-hover);
     }
 
-    /* IMAGE-ONLY HERO WITH 2 BUTTONS ONLY */
+    /* IMAGE-ONLY HERO WITH 2 BUTTONS ONLY — RESPONSIVE ON MOBILE & DESKTOP */
     .hero-section {
-      
       position: relative;
       width: 100%;
-      min-height: 430px;
+      aspect-ratio: 16 / 9;
+      min-height: 240px;
+      max-height: 540px;
       background-color: #0e1513;
       background-size: cover;
       background-position: center;
@@ -304,12 +255,22 @@
       display: flex;
       align-items: flex-end;
       justify-content: center;
-      padding: 36px 16px;
+      padding: 20px 14px;
     }
     @media (min-width: 768px) {
       .hero-section {
+        aspect-ratio: auto;
         min-height: 520px;
         padding: 48px 24px;
+      }
+    }
+    @media (max-width: 650px) {
+      .hero-section {
+        aspect-ratio: 16 / 10;
+        min-height: 220px;
+        background-size: contain;
+        background-position: top center;
+        padding: 14px 12px;
       }
     }
     .hero-placeholder-hint {
@@ -336,35 +297,35 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: center;
-      gap: 12px;
+      gap: 10px;
       width: 100%;
       max-width: 540px;
     }
     .hero-btn-wa {
-      flex: 1 1 220px;
+      flex: 1 1 200px;
       background: var(--emerald-btn);
       color: #fff;
       font-weight: 700;
-      font-size: 15px;
-      padding: 14px 22px;
+      font-size: 14px;
+      padding: 12px 18px;
       border-radius: 12px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 9px;
+      gap: 8px;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
     }
     .hero-btn-wa:hover {
       background: var(--emerald-btn-hover);
     }
     .hero-btn-browse {
-      flex: 1 1 200px;
+      flex: 1 1 180px;
       background: rgba(18, 24, 22, 0.92);
       color: var(--text);
       border: 1px solid var(--border-strong);
       font-weight: 700;
-      font-size: 15px;
-      padding: 14px 22px;
+      font-size: 14px;
+      padding: 12px 18px;
       border-radius: 12px;
       display: inline-flex;
       align-items: center;
@@ -375,6 +336,16 @@
     .hero-btn-browse:hover {
       border-color: var(--gold);
       color: var(--gold);
+    }
+    @media (min-width: 768px) {
+      .hero-buttons-only {
+        gap: 12px;
+      }
+      .hero-btn-wa,
+      .hero-btn-browse {
+        font-size: 15px;
+        padding: 14px 22px;
+      }
     }
 
     /* Section Headings */
@@ -606,7 +577,6 @@
       align-items: center;
       gap: 3px;
     }
-    /* Full visible title — never truncated or hidden */
     .product-name {
       font-size: 13.5px;
       font-weight: 700;
@@ -1100,7 +1070,7 @@
       line-height: 1.8;
     }
 
-    /* INDIVIDUAL PRODUCT DESCRIPTION VIEW (Matches Screenshot Layout) */
+    /* INDIVIDUAL PRODUCT DESCRIPTION VIEW */
     .product-detail-view {
       display: none;
       padding: 24px 0 80px;
@@ -1311,10 +1281,9 @@
     <div class="container top-utility-inner">
       <span>RAPID DELIVERY</span>
       <span>SAME-DAY GURUGRAM DELIVERY</span>
-      <a href="https://wa.me/918397843812?text=Hi%20Vape%20Shop%20Gurugram%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">+91 79008 62909</a>
+      <a href="https://wa.me/918397843812?text=Hi%20Vape%20Shop%20Gurugram%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">+91 83978 43812</a>
     </div>
   </div>
-
 
   <!-- Urgency Offer Bar -->
   <div class="offer-strip">
@@ -1538,7 +1507,7 @@
     font-size: 12px;
 }
 
-/* RIGHT IMAGE */
+/* RIGHT IMAGE — RESPONSIVE ON ALL SCREENS */
 
 #vsg-showcase .vsg-image-frame {
     width: 100%;
@@ -1551,7 +1520,8 @@
 
 #vsg-showcase .vsg-image {
     width: 100%;
-    height: 430px;
+    height: auto;
+    max-height: 430px;
     display: block;
     object-fit: contain;
     object-position: center;
@@ -1579,7 +1549,7 @@
     }
 
     #vsg-showcase .vsg-image {
-        height: 330px;
+        max-height: 330px;
     }
 }
 
@@ -1587,21 +1557,27 @@
 
 @media (max-width: 650px) {
     #vsg-showcase {
-        padding: 35px 18px;
+        padding: 32px 16px;
     }
 
     #vsg-showcase .vsg-inner {
         grid-template-columns: 1fr;
-        gap: 28px;
+        gap: 24px;
+    }
+
+    #vsg-showcase .vsg-label {
+        font-size: 11px;
+        padding: 8px 12px;
     }
 
     #vsg-showcase .vsg-heading {
-        font-size: 38px;
-        letter-spacing: -1.3px;
+        font-size: 32px;
+        letter-spacing: -1px;
     }
 
     #vsg-showcase .vsg-text {
-        font-size: 15px;
+        font-size: 14.5px;
+        line-height: 1.65;
     }
 
     #vsg-showcase .vsg-actions {
@@ -1613,8 +1589,12 @@
         width: 100%;
     }
 
+    #vsg-showcase .vsg-trust {
+        max-width: 100%;
+    }
+
     #vsg-showcase .vsg-trust-item {
-        padding: 5px 9px;
+        padding: 5px 8px;
     }
 
     #vsg-showcase .vsg-trust-item strong {
@@ -1625,9 +1605,14 @@
         font-size: 10px;
     }
 
+    #vsg-showcase .vsg-image-frame {
+        padding: 6px;
+    }
+
     #vsg-showcase .vsg-image {
+        width: 100%;
         height: auto;
-        max-height: 350px;
+        max-height: none;
     }
 }
 </style>
@@ -2193,7 +2178,7 @@
     // =========================================================
     // 1. PASTE YOUR HERO BANNER IMAGE URL BELOW
     // =========================================================
-    const HERO_BG_IMAGE = "/bannar main.png"; // Example: "images/hero-banner.jpg" or "https://..."
+    const HERO_BG_IMAGE = "./bannar%20main.png"; // Example: "images/hero-banner.jpg" or "https://..."
 
     const WHATSAPP_NUMBER = "918397843812";
 
@@ -2515,10 +2500,10 @@
     ];
 
     const STORE_FAQS = [
-      ["01", "Where can I buy an authentic vape in Gurugram?", "You can order online via WhatsApp (+91 79008 62909) for same-day doorstep delivery across Gurugram or visit our store at Level 2, Crosspoint Mall, Sector 28, DLF Phase IV, Gurugram 122002."],
+      ["01", "Where can I buy an authentic vape in Gurugram?", "You can order online via WhatsApp (+91 83978 43812) for same-day doorstep delivery across Gurugram or visit our store at Level 2, Crosspoint Mall, Sector 28, DLF Phase IV, Gurugram 122002."],
       ["02", "Do you deliver disposable vapes near me?", "Yes. We provide same-day discreet delivery under 90 minutes across Sector 28, Sector 43, Sector 54, Sector 56, Golf Course Road, Golf Course Extension Road, Sohna Road, DLF Phases 1–5, Cyber City, MG Road, and Udyog Vihar."],
       ["03", "Which is the best disposable vape brand in India?", "Elf Bar (Raya D3, TRIO 40K, MoonNight), Geek Bar Pulse, IGET, Vozol, Yuoto, Oxbar, and Nasty Bar are the most popular authentic brands in India, alongside IQOS ILUMA & TEREA heated tobacco sticks."],
-      ["04", "How do I order a vape on WhatsApp?", "Tap 'Buy' on any product or message +91 79008 62909 with your chosen brand, puff count, and flavour. Our team confirms stock immediately and dispatches your order in plain discreet packaging."],
+      ["04", "How do I order a vape on WhatsApp?", "Tap 'Buy' on any product or message +91 83978 43812 with your chosen brand, puff count, and flavour. Our team confirms stock immediately and dispatches your order in plain discreet packaging."],
       ["05", "Is cash on delivery available?", "Yes, both Cash on Delivery (COD) and UPI on Delivery are available across Gurugram after you verify the authenticity scratch code on the sealed box."],
       ["06", "Are your vapes genuine?", "100% genuine. Every device is directly imported, factory-sealed, and carries an official QR/scratch verification code that you can verify online before paying."]
     ];
@@ -2530,9 +2515,8 @@
     let showAllProducts = false;
 
     function waLink(message) {
-      return `https://wa.me/${8397843812}?text=${encodeURIComponent(message)}`;
+      return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
     }
-
 
     // Render Top-to-Bottom Stacked Brand Filters
     function renderFilters() {
@@ -2576,7 +2560,7 @@
 
       const grid = document.getElementById("productGrid");
       if (!visible.length) {
-        grid.innerHTML = `<div style="grid-column:1/-1;background:var(--bg-card);border:1px solid var(--border);padding:24px;border-radius:12px;text-align:center;color:var(--text-muted);">No matching products found. Message us on WhatsApp (+91 79008 62909) for instant stock check.</div>`;
+        grid.innerHTML = `<div style="grid-column:1/-1;background:var(--bg-card);border:1px solid var(--border);padding:24px;border-radius:12px;text-align:center;color:var(--text-muted);">No matching products found. Message us on WhatsApp (+91 83978 43812) for instant stock check.</div>`;
       } else {
         grid.innerHTML = visible.map(p => {
           const orderMsg = `Hi Vape Shop Gurugram, I want to order:
@@ -2633,7 +2617,7 @@ Please confirm same-day delivery.`;
     }
 
     // =========================================================
-    // 4. INDIVIDUAL PRODUCT DESCRIPTION PAGE (MATCHES SCREENSHOT)
+    // 4. INDIVIDUAL PRODUCT DESCRIPTION PAGE
     // =========================================================
     function openProductDetail(id) {
       const p = PRODUCTS.find(item => item.id === id);

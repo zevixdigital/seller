@@ -1,0 +1,2876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vape Shop Gurugram — Same-Day Delivery | Nanem Vape Store</title>
+  <meta name="description" content="Authentic disposable vapes, pod systems, Elf Bar, IGET, IQOS ILUMA & TEREA in Gurugram with same-day discreet delivery. Order directly on WhatsApp." />
+  <style>
+    :root {
+      --bg: #0b0f0e;
+      --bg-elevated: #121816;
+      --bg-card: #161e1b;
+      --bg-card-hover: #1c2622;
+      --border: #24312c;
+      --border-strong: #32443d;
+      --text: #f3f6f4;
+      --text-muted: #9eb0a8;
+      --text-dim: #71837b;
+      --emerald: #10b981;
+      --emerald-dark: #065f46;
+      --emerald-btn: #0e7a53;
+      --emerald-btn-hover: #129465;
+      --gold: #e5b869;
+      --gold-soft: rgba(229, 184, 105, 0.14);
+      --danger: #ef4444;
+      --whatsapp: #25d366;
+      --radius: 14px;
+      --radius-sm: 10px;
+      --max-w: 1200px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Age Gate Modal */
+    .age-gate {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 7, 0.94);
+      backdrop-filter: blur(8px);
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .age-gate.hidden {
+      display: none;
+    }
+    .age-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      max-width: 420px;
+      width: 100%;
+      padding: 28px 24px;
+      text-align: center;
+    }
+    .age-badge {
+      display: inline-block;
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid rgba(229, 184, 105, 0.35);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+      margin-bottom: 14px;
+    }
+    .age-box h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+    .age-box p {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 22px;
+    }
+    .age-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .btn-primary {
+      background: var(--emerald-btn);
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background 0.15s ease;
+    }
+    .btn-primary:hover {
+      background: var(--emerald-btn-hover);
+    }
+    .btn-secondary {
+      background: var(--bg-elevated);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      font-weight: 600;
+      font-size: 14px;
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-secondary:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--emerald);
+    }
+
+    /* Top Strip & Offer Bar */
+    .top-utility {
+      background: #070a09;
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+      padding: 7px 0;
+    }
+    .top-utility-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .top-utility span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .offer-strip {
+      background: linear-gradient(90deg, #092c20 0%, #123b2c 50%, #092c20 100%);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.28);
+      padding: 8px 0;
+      font-size: 12.5px;
+    }
+    .offer-strip-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      text-align: center;
+    }
+    .offer-pill {
+      background: var(--gold);
+      color: #0b0f0e;
+      font-weight: 800;
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .mini-timer {
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      color: var(--gold);
+      background: rgba(0, 0, 0, 0.35);
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: 1px solid rgba(229, 184, 105, 0.3);
+    }
+
+    /* Sticky Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(11, 15, 14, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 12px;
+    }
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #10b981, #065f46);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      color: var(--gold);
+      line-height: 1.1;
+    }
+    .brand-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 20px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+    .header-nav a:hover {
+      color: var(--text);
+    }
+    @media (min-width: 900px) {
+      .header-nav {
+        display: flex;
+      }
+    }
+    .header-cta {
+      background: var(--emerald-btn);
+      color: #fff;
+      padding: 9px 15px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+    }
+    .header-cta:hover {
+      background: var(--emerald-btn-hover);
+    }
+
+    /* IMAGE-ONLY HERO WITH 2 BUTTONS ONLY */
+    .hero-section {
+      
+      position: relative;
+      width: 100%;
+      min-height: 430px;
+      background-color: #0e1513;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 36px 16px;
+    }
+    @media (min-width: 768px) {
+      .hero-section {
+        min-height: 520px;
+        padding: 48px 24px;
+      }
+    }
+    .hero-placeholder-hint {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border: 1px dashed var(--border-strong);
+      background: rgba(11, 15, 14, 0.75);
+      color: var(--text-dim);
+      font-size: 12px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      pointer-events: none;
+      text-align: center;
+    }
+    .hero-section.has-image .hero-placeholder-hint {
+      display: none;
+    }
+    .hero-buttons-only {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      max-width: 540px;
+    }
+    .hero-btn-wa {
+      flex: 1 1 220px;
+      background: var(--emerald-btn);
+      color: #fff;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 22px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+    .hero-btn-wa:hover {
+      background: var(--emerald-btn-hover);
+    }
+    .hero-btn-browse {
+      flex: 1 1 200px;
+      background: rgba(18, 24, 22, 0.92);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 22px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+    .hero-btn-browse:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* Section Headings */
+    .section {
+      padding: 44px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      margin-bottom: 6px;
+    }
+    .section-title {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 10px;
+      line-height: 1.25;
+    }
+    @media (min-width: 768px) {
+      .section-title {
+        font-size: 30px;
+      }
+    }
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 14.5px;
+      max-width: 780px;
+      margin-bottom: 24px;
+    }
+
+    /* Categories Grid */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    @media (min-width: 768px) {
+      .cat-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+    }
+    @media (min-width: 1024px) {
+      .cat-grid {
+        grid-template-columns: repeat(6, 1fr);
+      }
+    }
+    .cat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 14px;
+      text-align: center;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .cat-card:hover {
+      border-color: var(--emerald);
+      background: var(--bg-card-hover);
+    }
+    .cat-icon {
+      width: 44px;
+      height: 44px;
+      margin: 0 auto 12px;
+      border-radius: 12px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      color: var(--emerald);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cat-card h3 {
+      font-size: 14.5px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .cat-card p {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Search & Top-to-Bottom Stacked Filter Pills (NO HORIZONTAL SCROLL) */
+    .catalog-controls {
+      margin-bottom: 22px;
+    }
+    .search-bar-wrap {
+      position: relative;
+      margin-bottom: 14px;
+    }
+    .search-input {
+      width: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      padding: 13px 16px 13px 42px;
+      border-radius: 12px;
+      font-size: 14px;
+      outline: none;
+    }
+    .search-input:focus {
+      border-color: var(--emerald);
+    }
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+    .filter-pills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      overflow: visible;
+    }
+    .filter-pill {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+    .filter-pill:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+    .filter-pill.active {
+      background: var(--emerald-btn);
+      border-color: var(--emerald);
+      color: #fff;
+    }
+
+    /* Product Grid — Responsive & Full Unclipped Product Names */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (min-width: 680px) {
+      .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+    }
+    @media (min-width: 1024px) {
+      .product-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 18px;
+      }
+    }
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.15s ease;
+    }
+    .product-card:hover {
+      border-color: var(--emerald);
+    }
+    .product-img-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: #101614;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .product-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .img-slot-placeholder {
+      padding: 12px;
+      text-align: center;
+      color: var(--text-dim);
+      font-size: 11.5px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+    .discount-tag {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: #dc2626;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 7px;
+      border-radius: 6px;
+    }
+    .product-body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 6px;
+    }
+    .product-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+    .rating-badge {
+      color: var(--gold);
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+    /* Full visible title — never truncated or hidden */
+    .product-name {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.38;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+      cursor: pointer;
+    }
+    .product-name:hover {
+      color: var(--emerald);
+    }
+    .product-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+      margin-top: auto;
+      padding-top: 4px;
+    }
+    .price-now {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .price-old {
+      font-size: 12.5px;
+      color: var(--text-dim);
+      text-decoration: line-through;
+    }
+    .product-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .btn-buy-card {
+      background: var(--emerald-btn);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 10px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    .btn-buy-card:hover {
+      background: var(--emerald-btn-hover);
+    }
+    .btn-specs-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 9px 10px;
+      border-radius: 8px;
+    }
+    .btn-specs-card:hover {
+      color: var(--text);
+      border-color: var(--emerald);
+    }
+    .show-more-wrap {
+      margin-top: 22px;
+      text-align: center;
+    }
+
+    /* Flash Sale Urgency Banner */
+    .flash-banner {
+      background: linear-gradient(135deg, #11261f 0%, #171f1c 60%, #241d11 100%);
+      border: 1px solid rgba(229, 184, 105, 0.35);
+      border-radius: 18px;
+      padding: 26px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    @media (min-width: 820px) {
+      .flash-banner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 32px 36px;
+      }
+    }
+    .flash-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(239, 68, 68, 0.16);
+      color: #f87171;
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 10px;
+    }
+    .flash-banner h2 {
+      font-size: 26px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .flash-banner p {
+      color: var(--text-muted);
+      font-size: 14.5px;
+      max-width: 500px;
+      margin-bottom: 16px;
+    }
+    .countdown-boxes {
+      display: flex;
+      gap: 10px;
+    }
+    .cd-box {
+      background: #0b0f0e;
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      min-width: 76px;
+      padding: 12px 10px;
+      text-align: center;
+    }
+    .cd-num {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--gold);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.1;
+    }
+    .cd-label {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+      margin-top: 4px;
+    }
+
+    /* Feature Grid & Steps */
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 640px) {
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (min-width: 960px) {
+      .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .feature-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .feature-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--emerald);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    .feature-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .feature-card p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 768px) {
+      .steps-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+    .step-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .step-num {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .step-card h3 {
+      font-size: 15.5px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .step-card p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    /* Brands Pills */
+    .brands-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .brand-chip {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    /* Reviews Grid */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 768px) {
+      .reviews-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .review-text {
+      font-size: 14px;
+      color: var(--text);
+    }
+    .reviewer {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--emerald-dark);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Coverage Grid */
+    .coverage-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 640px) {
+      .coverage-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (min-width: 960px) {
+      .coverage-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .coverage-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: border-color 0.15s ease;
+    }
+    .coverage-item:hover {
+      border-color: var(--emerald);
+    }
+    .coverage-item strong {
+      display: block;
+      font-size: 13.5px;
+      color: var(--text);
+    }
+    .coverage-item span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      text-align: left;
+      font-size: 14.5px;
+      font-weight: 700;
+    }
+    .faq-num {
+      color: var(--emerald);
+      margin-right: 10px;
+      font-variant-numeric: tabular-nums;
+    }
+    .faq-a {
+      display: none;
+      padding: 0 18px 16px;
+      color: var(--text-muted);
+      font-size: 13.5px;
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    /* Journal */
+    .journal-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 768px) {
+      .journal-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .journal-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .journal-tag {
+      font-size: 11.5px;
+      color: var(--gold);
+      font-weight: 700;
+    }
+    .journal-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 6px 0;
+    }
+    .journal-card p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    /* Inner Circle */
+    .newsletter-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
+      padding: 26px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    @media (min-width: 768px) {
+      .newsletter-box {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 30px 32px;
+      }
+    }
+    .newsletter-form {
+      display: flex;
+      gap: 8px;
+      width: 100%;
+      max-width: 420px;
+    }
+    .newsletter-form input {
+      flex: 1;
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+
+    /* SEO Guide */
+    .seo-block {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    @media (min-width: 768px) {
+      .seo-block {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .seo-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .seo-card h3 {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .seo-card p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    .footer {
+      background: #070a09;
+      padding: 44px 0 90px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      margin-bottom: 32px;
+    }
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+      }
+    }
+    .footer h4 {
+      color: var(--text);
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+    .footer ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .footer ul a:hover {
+      color: var(--emerald);
+    }
+    .popular-searches {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+      margin-bottom: 20px;
+      font-size: 12px;
+      color: var(--text-dim);
+      line-height: 1.8;
+    }
+
+    /* INDIVIDUAL PRODUCT DESCRIPTION VIEW (Matches Screenshot Layout) */
+    .product-detail-view {
+      display: none;
+      padding: 24px 0 80px;
+    }
+    .product-detail-view.active {
+      display: block;
+    }
+    .storefront-view.hidden {
+      display: none;
+    }
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      padding: 9px 15px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .back-btn:hover {
+      border-color: var(--emerald);
+    }
+    .pdp-hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 28px;
+    }
+    @media (min-width: 768px) {
+      .pdp-hero {
+        grid-template-columns: 340px 1fr;
+        padding: 28px;
+      }
+    }
+    .pdp-img-wrap {
+      aspect-ratio: 1 / 1;
+      background: #101614;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .pdp-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .pdp-info h1 {
+      font-size: 24px;
+      font-weight: 800;
+      margin: 8px 0 12px;
+      line-height: 1.3;
+    }
+    .pdp-price-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .pdp-price {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--emerald);
+    }
+    .pdp-mrp {
+      font-size: 16px;
+      color: var(--text-dim);
+      text-decoration: line-through;
+    }
+    .pdp-save {
+      background: rgba(220, 38, 38, 0.18);
+      color: #f87171;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .pdp-section-title {
+      font-size: 19px;
+      font-weight: 800;
+      margin: 26px 0 12px;
+    }
+    .specs-table {
+      width: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      border-collapse: collapse;
+    }
+    .specs-table tr {
+      border-bottom: 1px solid var(--border);
+    }
+    .specs-table tr:last-child {
+      border-bottom: none;
+    }
+    .specs-table td {
+      padding: 13px 16px;
+      font-size: 13.5px;
+    }
+    .specs-table td:first-child {
+      color: var(--text-muted);
+      width: 40%;
+    }
+    .specs-table td:last-child {
+      font-weight: 600;
+      color: var(--text);
+    }
+    .ingredients-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .ingredients-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 13.5px;
+      color: var(--text);
+    }
+    @media (min-width: 640px) {
+      .ingredients-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .ingredients-note {
+      font-size: 12px;
+      color: var(--text-dim);
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+    }
+    .pros-cons-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 18px;
+    }
+    @media (min-width: 640px) {
+      .pros-cons-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .pc-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .pc-card h3 {
+      font-size: 15.5px;
+      margin-bottom: 10px;
+    }
+    .pc-card ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    /* Floating WhatsApp Button */
+    .floating-wa {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 950;
+      background: #128c5e;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      padding: 11px 18px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+    .floating-wa:hover {
+      background: var(--emerald-btn-hover);
+    }
+    .floating-wa small {
+      display: block;
+      font-size: 10px;
+      font-weight: 600;
+      opacity: 0.9;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body>
+
+   <!-- Top Utility Bar -->
+  <div class="top-utility">
+    <div class="container top-utility-inner">
+      <span>RAPID DELIVERY</span>
+      <span>SAME-DAY GURUGRAM DELIVERY</span>
+      <a href="https://wa.me/917900862909?text=Hi%20Vape%20Shop%20Gurugram%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">+91 79008 62909</a>
+    </div>
+  </div>
+
+<!-- 21+ Age Verification Gate -->
+  <div id="ageGate" class="age-gate">
+    <div class="age-box">
+      <span class="age-badge">21+ ADULTS ONLY</span>
+      <h2>Age Verification Required</h2>
+      <p>This website sells nicotine and vaping products intended strictly for adults aged 21 and above in Gurugram &amp; India. Vaping contains nicotine, which is addictive.</p>
+      <div class="age-actions">
+        <button class="btn-primary" onclick="confirmAge()">I am 21 or Older</button>
+        <button class="btn-secondary" onclick="window.location.href='https://www.google.com'">Exit</button>
+      </div>
+    </div>
+  </div>
+ 
+  <!-- Urgency Offer Bar -->
+  <div class="offer-strip">
+    <div class="container offer-strip-inner">
+      <span class="offer-pill">LIMITED OFFER</span>
+      <span>Flat up to <strong>21% OFF</strong> + Free Discreet Same-Day Delivery in Gurugram</span>
+      <span class="mini-timer" id="miniTimer">11:59:54</span>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" onclick="showStorefront()">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 2h6v4H9z"/><rect x="7" y="6" width="10" height="16" rx="2"/><path d="M12 10v6"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">VAPE SHOP</div>
+          <div class="brand-sub">Gurugram</div>
+        </div>
+      </a>
+
+      <nav class="header-nav">
+        <a href="#categories" onclick="showStorefront()">Categories</a>
+        <a href="#catalog" onclick="showStorefront()">Products</a>
+        <a href="#how-it-works" onclick="showStorefront()">How It Works</a>
+        <a href="#coverage" onclick="showStorefront()">Gurugram Delivery</a>
+        <a href="#faq" onclick="showStorefront()">FAQ</a>
+      </nav>
+
+      <a class="header-cta" href="https://wa.me/917900862909?text=Hi%20Vape%20Shop%20Gurugram%2C%20I%20want%20to%20order%20a%20vape." target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+        Order now
+      </a>
+    </div>
+  </header>
+
+  <!-- MAIN STOREFRONT VIEW -->
+  <main id="storefrontView" class="storefront-view">
+
+    <!-- HERO SECTION: IMAGE ONLY + 2 BUTTONS ONLY -->
+    <section id="heroSection" class="hero-section">
+      <div class="hero-placeholder-hint">
+        Add your Hero Banner Image URL in <code>hero bg </code> inside &lt;script&gt;
+      </div>
+      <div class="hero-buttons-only">
+        <a class="hero-btn-wa" href="https://wa.me/917900862909?text=Hi%20Vape%20Shop%20Gurugram%2C%20I%20want%20to%20buy%20now%20with%20same-day%20delivery." target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+          Buy Now on WhatsApp
+        </a>
+        <a class="hero-btn-browse" href="#catalog">
+          Browse All Products
+        </a>
+      </div>
+    </section>
+
+
+
+<!-- VAPE SHOP GURUGRAM - PREMIUM INTRO SECTION -->
+<section id="vsg-showcase">
+
+<style>
+#vsg-showcase {
+    width: 100%;
+    background: #07151e;
+    background-image: radial-gradient(
+        ellipse at 80% 45%,
+        rgba(20, 65, 76, 0.35),
+        transparent 55%
+    );
+    color: #ffffff;
+    padding: 55px 4%;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+#vsg-showcase * {
+    box-sizing: border-box;
+}
+
+#vsg-showcase .vsg-inner {
+    max-width: 1450px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    align-items: center;
+    gap: 45px;
+}
+
+/* LEFT CONTENT */
+
+#vsg-showcase .vsg-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    border: 1px solid rgba(111, 228, 220, 0.55);
+    background: rgba(77, 205, 194, 0.07);
+    color: #a3f5ee;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    margin-bottom: 20px;
+}
+
+#vsg-showcase .vsg-pulse {
+    width: 9px;
+    height: 9px;
+    background: #74f4e8;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #74f4e8;
+}
+
+#vsg-showcase .vsg-heading {
+    font-size: clamp(36px, 4.3vw, 61px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 20px;
+}
+
+#vsg-showcase .vsg-heading span {
+    color: #75e9df;
+    display: inline;
+}
+
+#vsg-showcase .vsg-text {
+    font-size: 17px;
+    line-height: 1.75;
+    color: #cbd8de;
+    margin: 0 0 27px;
+    max-width: 680px;
+}
+
+/* BUTTONS */
+
+#vsg-showcase .vsg-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+#vsg-showcase .vsg-actions a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    min-height: 54px;
+    padding: 14px 23px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 800;
+    transition: all 0.3s ease;
+}
+
+#vsg-showcase .vsg-buy {
+    color: #07847e;
+    background: #ffffff;
+    box-shadow: 0 5px 22px rgba(70, 240, 220, 0.16);
+}
+
+#vsg-showcase .vsg-buy:hover {
+    background: #8af3e9;
+    transform: translateY(-3px);
+}
+
+#vsg-showcase .vsg-browse {
+    color: #ffffff;
+    background: rgba(255,255,255,0.025);
+    border: 1px solid #526c7a;
+}
+
+#vsg-showcase .vsg-browse:hover {
+    border-color: #75e9df;
+    background: rgba(117,233,223,0.08);
+    transform: translateY(-3px);
+}
+
+/* FEATURES */
+
+#vsg-showcase .vsg-trust {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 570px;
+    margin-top: 29px;
+}
+
+#vsg-showcase .vsg-trust-item {
+    padding: 5px 17px;
+    border-left: 2px solid #4b999c;
+}
+
+#vsg-showcase .vsg-trust-item:first-child {
+    padding-left: 15px;
+}
+
+#vsg-showcase .vsg-trust-icon {
+    display: block;
+    color: #8df5e9;
+    font-size: 21px;
+    margin-bottom: 9px;
+}
+
+#vsg-showcase .vsg-trust-item strong {
+    display: block;
+    color: #ffffff;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+#vsg-showcase .vsg-trust-item small {
+    display: block;
+    color: #bacbd1;
+    font-size: 12px;
+}
+
+/* RIGHT IMAGE */
+
+#vsg-showcase .vsg-image-frame {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid rgba(126, 185, 195, 0.28);
+    border-radius: 13px;
+    background: rgba(255,255,255,0.025);
+    overflow: hidden;
+}
+
+#vsg-showcase .vsg-image {
+    width: 100%;
+    height: 430px;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 8px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    #vsg-showcase {
+        padding: 45px 5%;
+    }
+
+    #vsg-showcase .vsg-inner {
+        grid-template-columns: 1fr 0.85fr;
+        gap: 25px;
+    }
+
+    #vsg-showcase .vsg-heading {
+        font-size: 39px;
+    }
+
+    #vsg-showcase .vsg-text {
+        font-size: 15px;
+    }
+
+    #vsg-showcase .vsg-image {
+        height: 330px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    #vsg-showcase {
+        padding: 35px 18px;
+    }
+
+    #vsg-showcase .vsg-inner {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    #vsg-showcase .vsg-heading {
+        font-size: 38px;
+        letter-spacing: -1.3px;
+    }
+
+    #vsg-showcase .vsg-text {
+        font-size: 15px;
+    }
+
+    #vsg-showcase .vsg-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #vsg-showcase .vsg-actions a {
+        width: 100%;
+    }
+
+    #vsg-showcase .vsg-trust-item {
+        padding: 5px 9px;
+    }
+
+    #vsg-showcase .vsg-trust-item strong {
+        font-size: 12px;
+    }
+
+    #vsg-showcase .vsg-trust-item small {
+        font-size: 10px;
+    }
+
+    #vsg-showcase .vsg-image {
+        height: auto;
+        max-height: 350px;
+    }
+}
+</style>
+
+<div class="vsg-inner">
+
+    <!-- LEFT SIDE -->
+    <div class="vsg-content">
+
+        <div class="vsg-label">
+            <span class="vsg-pulse"></span>
+            SAME-DAY DELIVERY · GURUGRAM
+        </div>
+
+        <h2 class="vsg-heading">
+            Best Disposable Vape Shop
+            <span>in Gurugram</span>
+        </h2>
+
+        <p class="vsg-text">
+            Authentic Elf Bar, Geek Bar, IGET, Vozol, Yuoto,
+            Oxbar, IQOS ILUMA and TEREA — delivered same-day
+            to Sector 28, Golf Course Road, Sohna Road,
+            Golf Course Extension Road and DLF Phases.
+        </p>
+
+        <div class="vsg-actions">
+
+            <a href="https://wa.me/917900862909?text=Hi%20Vape%20Shop%20Gurugram%2C%20I%20want%20to%20buy%20now%20with%20same-day%20delivery."
+               class="vsg-buy"
+               target="_blank"
+               rel="noopener">
+                Buy Now on WhatsApp
+                <span>→</span>
+            </a>
+
+            <a href="#catalog" class="vsg-browse">
+                Browse All Products
+            </a>
+
+        </div>
+
+        <div class="vsg-trust">
+
+            <div class="vsg-trust-item">
+                <span class="vsg-trust-icon">♧</span>
+                <strong>Same Day</strong>
+                <small>Delivery</small>
+            </div>
+
+            <div class="vsg-trust-item">
+                <span class="vsg-trust-icon">◎</span>
+                <strong>100%</strong>
+                <small>Authentic</small>
+            </div>
+
+            <div class="vsg-trust-item">
+                <span class="vsg-trust-icon">♢</span>
+                <strong>Premium</strong>
+                <small>Imported</small>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE BANNER -->
+    <div class="vsg-image-frame">
+
+        <img
+            src="./images/bannar%20main.png"
+            alt="Vape Shop Gurugram"
+            class="vsg-image"
+        >
+
+    </div>
+
+</div>
+
+</section>
+<!-- END VAPE SHOP INTRO -->
+
+
+    <!-- CATEGORIES SECTION -->
+    <section id="categories" class="section">
+      <div class="container">
+        <div class="section-eyebrow">EXPLORE THE COLLECTION</div>
+        <h2 class="section-title">Shop vape categories in Gurugram</h2>
+        <p class="section-desc">
+          From premium long-lasting disposable vapes (15000 &amp; 25000 puffs) and rechargeable pod systems to nicotine salts and the best vape flavours — blueberry ice, mango ice, watermelon ice, grape ice, lychee ice, strawberry kiwi, cola ice, double apple, mint and pan flavour — all 100% authentic and ready for same-day delivery in Gurugram.
+        </p>
+
+        <div class="cat-grid">
+          <a href="#catalog" class="cat-card" onclick="filterByCategory('Disposable Vapes')">
+            <div class="cat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="6" width="8" height="16" rx="2"/><path d="M10 2h4v4h-4z"/><line x1="8" y1="11" x2="16" y2="11"/></svg>
+            </div>
+            <h3>Disposable Vapes</h3>
+            <p>120+ products</p>
+          </a>
+
+          <a href="#catalog" class="cat-card" onclick="filterByCategory('Pod Systems')">
+            <div class="cat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l1 5v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8l1-5z"/><circle cx="12" cy="14" r="1.5"/></svg>
+            </div>
+            <h3>Pod Systems</h3>
+            <p>80+ products</p>
+          </a>
+
+          <a href="#catalog" class="cat-card" onclick="filterByCategory('E-Liquids')">
+            <div class="cat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2h4v3l2 3v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8l2-3V2z"/><line x1="8" y1="13" x2="16" y2="13"/></svg>
+            </div>
+            <h3>E-Liquids</h3>
+            <p>300+ products</p>
+          </a>
+
+          <a href="#catalog" class="cat-card" onclick="filterByCategory('Vape Kits')">
+            <div class="cat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="9" height="15" rx="2"/><path d="M7 3h3v4H7z"/><path d="M16 10h4v12h-4z"/></svg>
+            </div>
+            <h3>Vape Kits</h3>
+            <p>65+ products</p>
+          </a>
+
+          <a href="#catalog" class="cat-card" onclick="filterByCategory('Accessories')">
+            <div class="cat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </div>
+            <h3>Accessories</h3>
+            <p>200+ products</p>
+          </a>
+
+          <a href="#catalog" class="cat-card" onclick="filterByCategory('Nicotine Salts')">
+            <div class="cat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            </div>
+            <h3>Nicotine Salts</h3>
+            <p>150+ products</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS CATALOG (TOP-TO-BOTTOM STACKED FILTERS) -->
+    <section id="catalog" class="section">
+      <div class="container">
+        <div class="section-eyebrow">CURATED CATALOG · 46 ITEMS</div>
+        <h2 class="section-title">Featured products</h2>
+        <p class="section-desc">Tap any product card or "Specs" to view full device specifications, ingredients &amp; FAQs, or tap "Buy" for instant WhatsApp ordering.</p>
+
+        <div class="catalog-controls">
+          <div class="search-bar-wrap">
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input id="searchInput" class="search-input" type="text" placeholder="Search Elf Bar Raya, TRIO, MoonNight, IGET, IQOS Terea, Nasty Bar..." oninput="renderProducts()" />
+          </div>
+
+          <!-- Top-to-Bottom Stacked Brand Filters (No horizontal scroll) -->
+          <div id="filterPills" class="filter-pills-wrap"></div>
+        </div>
+
+        <div id="productGrid" class="product-grid"></div>
+
+        <div id="showMoreWrap" class="show-more-wrap">
+          <button id="showMoreBtn" class="btn-secondary" onclick="toggleShowAll()">Show more products (34 left)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLASH SALE LIVE COUNTDOWN -->
+    <section class="section">
+      <div class="container">
+        <div class="flash-banner">
+          <div>
+            <span class="flash-badge">● FLASH SALE LIVE</span>
+            <h2>Experience the future of vaping</h2>
+            <p>Get up to 40% off on premium imported devices. Limited stock, exclusive pricing across Gurugram.</p>
+            <a class="btn-primary" href="https://wa.me/917900862909?text=Hi%20Vape%20Shop%20Gurugram%2C%20I%20want%20to%20claim%20the%20Flash%20Sale%20offer!" target="_blank" rel="noopener">
+              Buy on WhatsApp
+            </a>
+          </div>
+
+          <div>
+            <div style="font-size:12px;color:var(--text-muted);margin-bottom:8px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;">Ends in</div>
+            <div class="countdown-boxes">
+              <div class="cd-box">
+                <div class="cd-num" id="cdHours">11</div>
+                <div class="cd-label">HOURS</div>
+              </div>
+              <div class="cd-box">
+                <div class="cd-num" id="cdMins">59</div>
+                <div class="cd-label">MINUTES</div>
+              </div>
+              <div class="cd-box">
+                <div class="cd-num" id="cdSecs">54</div>
+                <div class="cd-label">SECONDS</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section id="why-us" class="section">
+      <div class="container">
+        <div class="section-eyebrow">WHY CHOOSE US</div>
+        <h2 class="section-title">The authentic vape shop Gurugram trusts</h2>
+        <p class="section-desc">
+          Original disposable vapes, premium flavours and fast delivery near Sector 28, Sector 43, Golf Course Road, Sohna Road, Golf Course Extension Road, DLF Phases and Sectors 29 &amp; 56 — plus a friendly vape buying guide for beginners covering puff count, nicotine strength and popular Elf Bar and Geek Bar flavours.
+        </p>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18H3c-.6 0-1-.4-1-1V7c0-.6.4-1 1-1h10c.6 0 1 .4 1 1v11"/><path d="M14 9h4l4 4v4c0 .6-.4 1-1 1h-2"/><circle cx="7" cy="18" r="2"/><path d="M15 18H9"/><circle cx="17" cy="18" r="2"/></svg>
+            </div>
+            <h3>Fast Delivery</h3>
+            <p>Same-day delivery across Gurugram.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>100% Authentic</h3>
+            <p>Directly imported and verified premium products.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            </div>
+            <h3>Secure Payments</h3>
+            <p>256-bit encrypted checkout with multiple methods.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            </div>
+            <h3>Premium Support</h3>
+            <p>Dedicated 24/7 vape experts at your service.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <h3>Wide Range</h3>
+            <p>Over 800+ SKUs from world-class global brands.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <h3>Discreet Packaging</h3>
+            <p>Plain, signature-confirmed luxury packaging.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-eyebrow">HOW IT WORKS</div>
+        <h2 class="section-title">Vape delivery in 4 simple steps</h2>
+        <p class="section-desc">From WhatsApp order to your doorstep in Gurugram — usually under 90 minutes.</p>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1.</div>
+            <h3>Message on WhatsApp</h3>
+            <p>Share the brand, model and flavour with our team on 917900862909.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2.</div>
+            <h3>Instant Confirmation</h3>
+            <p>We confirm stock, authenticity code and total price within minutes.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3.</div>
+            <h3>Same-Day Dispatch</h3>
+            <p>Discreet packaging, dispatched across Gurugram, DLF Phases and Sohna Road.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">4.</div>
+            <h3>Cash or UPI on Delivery</h3>
+            <p>Pay only after you verify the scratch code — 100% authentic guarantee.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AUTHORISED STOCKIST -->
+    <section class="section">
+      <div class="container">
+        <div class="section-eyebrow">AUTHORISED STOCKIST</div>
+        <h2 class="section-title">Premium brands, verified authentic</h2>
+        <p class="section-desc">100% authentic — every unit ships with a scratch-code you can verify online.</p>
+
+        <div class="brands-wrap">
+          <span class="brand-chip">Elf Bar</span>
+          <span class="brand-chip">Geek Bar</span>
+          <span class="brand-chip">IGET</span>
+          <span class="brand-chip">Vozol</span>
+          <span class="brand-chip">Yuoto</span>
+          <span class="brand-chip">Oxbar</span>
+          <span class="brand-chip">IQOS</span>
+          <span class="brand-chip">RELX</span>
+          <span class="brand-chip">Vaporesso</span>
+          <span class="brand-chip">Uwell</span>
+          <span class="brand-chip">Al Fakher</span>
+          <span class="brand-chip">Nasty Bar</span>
+          <span class="brand-chip">Lost Mary</span>
+          <span class="brand-chip">SMOK</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-eyebrow">REVIEWS</div>
+        <h2 class="section-title">Loved by Gurugram</h2>
+        <div class="reviews-grid">
+          <div class="review-card">
+            <p class="review-text">"Genuine premium products and unbelievably fast delivery. The packaging itself feels luxury."</p>
+            <div class="reviewer">
+              <div class="avatar">A</div>
+              <div><strong>Arjun M.</strong><div style="font-size:12px;color:var(--text-muted)">Gurugram</div></div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <p class="review-text">"Best curated selection in Gurugram. Their flavour recommendations have been spot-on every single time."</p>
+            <div class="reviewer">
+              <div class="avatar">P</div>
+              <div><strong>Priya S.</strong><div style="font-size:12px;color:var(--text-muted)">South DLF Phases</div></div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <p class="review-text">"Switched from three different stores. Vapeshop's authenticity and support is on another level."</p>
+            <div class="reviewer">
+              <div class="avatar">K</div>
+              <div><strong>Kabir R.</strong><div style="font-size:12px;color:var(--text-muted)">DLF Phases</div></div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <p class="review-text">"Ordered at 11pm, delivered by breakfast. Absolute lifesaver — and the flavours are unreal."</p>
+            <div class="reviewer">
+              <div class="avatar">A</div>
+              <div><strong>Ananya D.</strong><div style="font-size:12px;color:var(--text-muted)">Sector 56</div></div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <p class="review-text">"Only place in Gurugram I trust for authentic Elf Bar. Their team knows every device inside out."</p>
+            <div class="reviewer">
+              <div class="avatar">R</div>
+              <div><strong>Rohan V.</strong><div style="font-size:12px;color:var(--text-muted)">Sector 28</div></div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <p class="review-text">"Discreet packaging, honest pricing, and premium taste. Nothing else comes close."</p>
+            <div class="reviewer">
+              <div class="avatar">M</div>
+              <div><strong>Meher K.</strong><div style="font-size:12px;color:var(--text-muted)">Golf Course Rd</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COVERAGE -->
+    <section id="coverage" class="section">
+      <div class="container">
+        <div class="section-eyebrow">COVERAGE</div>
+        <h2 class="section-title">Vape delivery across Gurugram</h2>
+        <p class="section-desc">Discreet, tracked delivery to every major hub in Gurugram and neighbouring cities. Tap any zone to order on WhatsApp.</p>
+        <div id="coverageGrid" class="coverage-grid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-eyebrow">QUESTIONS</div>
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div id="faqList" class="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- JOURNAL -->
+    <section class="section">
+      <div class="container">
+        <div class="section-eyebrow">FROM THE JOURNAL</div>
+        <h2 class="section-title">Vape guides &amp; reviews</h2>
+        <div class="journal-grid">
+          <div class="journal-card">
+            <div>
+              <div class="journal-tag">Buying Guide · 6 min read</div>
+              <h3>Elf Bar TE6000 vs BC5000 — Which One Should You Buy?</h3>
+              <p>Full comparison of puff count, battery life, flavour range and price in India.</p>
+            </div>
+            <a class="btn-secondary" href="https://wa.me/917900862909?text=Hi%2C%20I%20want%20to%20read%20the%20Elf%20Bar%20TE6000%20vs%20BC5000%20guide%20and%20check%20stock." target="_blank" rel="noopener">Read article</a>
+          </div>
+
+          <div class="journal-card">
+            <div>
+              <div class="journal-tag">Flavours · 5 min read</div>
+              <h3>Top 10 Disposable Vape Flavours in India (2025)</h3>
+              <p>The most-ordered fruit, menthol and dessert flavours in Gurugram right now.</p>
+            </div>
+            <a class="btn-secondary" href="https://wa.me/917900862909?text=Hi%2C%20share%20your%20top%2010%20disposable%20vape%20flavours%20in%20stock." target="_blank" rel="noopener">Read article</a>
+          </div>
+
+          <div class="journal-card">
+            <div>
+              <div class="journal-tag">IQOS · 7 min read</div>
+              <h3>IQOS ILUMA i Prime &amp; TEREA Sticks — Beginner Guide</h3>
+              <p>How heat-not-burn works, blade-free ILUMA vs classic IQOS, and TEREA flavour notes.</p>
+            </div>
+            <a class="btn-secondary" href="https://wa.me/917900862909?text=Hi%2C%20I%20want%20details%20on%20IQOS%20ILUMA%20and%20TEREA%20sticks." target="_blank" rel="noopener">Read article</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVATE DROPS -->
+    <section class="section">
+      <div class="container">
+        <div class="newsletter-box">
+          <div>
+            <div class="section-eyebrow">PRIVATE DROPS &amp; AVAILABILITY</div>
+            <h2 class="section-title" style="margin-bottom:4px;">Join the inner circle</h2>
+            <p style="color:var(--text-muted);font-size:14px;">Early access to drops, exclusive flavours, and member-only pricing.</p>
+          </div>
+          <form class="newsletter-form" onsubmit="subscribeInnerCircle(event)">
+            <input id="innerEmail" type="email" placeholder="you@email.com" required />
+            <button type="submit" class="btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- GURUGRAM VAPE GUIDE -->
+    <section class="section">
+      <div class="container">
+        <div class="section-eyebrow">GURUGRAM VAPE GUIDE</div>
+        <h2 class="section-title">Best Vape Shop in Gurugram — Same-Day Delivery</h2>
+        <p class="section-desc">
+          Looking for a vape shop near me in Gurugram? Nanem Vape Store Gurugram is the most-trusted destination for authentic disposable vapes, pod systems and IQOS heat-not-burn devices in Gurugram. Walk-in at Crosspoint Mall, Sector 28 or order on WhatsApp for same-day delivery to Sector 28, Golf Course Road, Sohna Road, Golf Course Extension Road, DLF Phases and Sectors 29, 56 and 57.
+        </p>
+
+        <div class="seo-block">
+          <div class="seo-card">
+            <h3>Top Disposable Vape Brands We Stock</h3>
+            <p>Buy Elf Bar BC5000, TE6000 and Pi9000, Geek Bar Pulse, IGET Bar, Hot and King, Vozol Gear 10000, Yuoto Thanos 5000, Oxbar G8000, Relx Infinity, Vaporesso XROS, Uwell Caliburn and Al Fakher Crown Bar — all 100% authentic with scratch-code verification. Rechargeable 15,000 and 25,000-puff vapes in stock.</p>
+          </div>
+
+          <div class="seo-card">
+            <h3>IQOS ILUMA &amp; TEREA Sticks in Gurugram</h3>
+            <p>Genuine IQOS ILUMA i Prime, ILUMA One and the full TEREA range — Amber, Bronze, Silver, Turquoise, Purple Wave, Sun Pearl, Zing Wave and Summer Wave — delivered same-day in Gurugram.</p>
+          </div>
+
+          <div class="seo-card">
+            <h3>Most-Searched Vape Flavours in India</h3>
+            <p>Blueberry Ice, Mango Ice, Watermelon Ice, Blue Razz Ice, Strawberry Kiwi, Grape Ice, Lychee Ice, Cola Ice, Double Apple, Mint, Pan and Paan Rasna — explore over 200 premium vape flavours curated for Indian palates.</p>
+          </div>
+
+          <div class="seo-card">
+            <h3>Order a Vape on WhatsApp — Gurugram</h3>
+            <p>Tap to chat on WhatsApp at 917900862909 or call us directly. Cash on delivery and UPI accepted. Discreet packaging on every order.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- INDIVIDUAL PRODUCT DESCRIPTION PAGE VIEW -->
+  <section id="productDetailView" class="product-detail-view">
+    <div class="container">
+      <button class="back-btn" onclick="showStorefront()">
+        ← Back to All Products
+      </button>
+
+      <div id="pdpContent"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="newsletter-box" style="margin-bottom:36px;">
+        <div>
+          <strong style="color:var(--text);font-size:17px;">Private assistance, seven days a week</strong>
+          <p style="font-size:13.5px;margin-top:4px;">Find your next device with expert guidance.</p>
+        </div>
+        <a class="btn-primary" href="https://wa.me/917900862909?text=Hi%20Vape%20Shop%20Gurugram%2C%20I%20need%20expert%20guidance%20on%20choosing%20a%20device." target="_blank" rel="noopener">
+          Chat on WhatsApp
+        </a>
+      </div>
+
+      <div class="footer-grid">
+        <div>
+          <h4 style="color:var(--gold);font-size:16px;">Vape Shop Gurugram</h4>
+          <p style="margin-bottom:10px;">Gurugram's most refined vape destination. Premium devices, curated flavours, delivered fast.</p>
+          <p>Level 2, Crosspoint Mall, Sector 28, DLF Phase IV, Gurugram 122002</p>
+          <p style="margin-top:6px;">WhatsApp: <a href="https://wa.me/917900862909" style="color:var(--emerald)">917900862909</a></p>
+          <p>Email: <a href="mailto:hello@vapeshop.in">hello@vapeshop.in</a></p>
+        </div>
+
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#catalog" onclick="showStorefront();filterByBrand('All')">All Products</a></li>
+            <li><a href="#catalog" onclick="showStorefront();filterByBrand('Elf Bar Raya')">Elf Bar</a></li>
+            <li><a href="#catalog" onclick="showStorefront();filterByBrand('IQOS Terea')">IQOS &amp; TEREA</a></li>
+            <li><a href="#catalog" onclick="showStorefront();filterByBrand('IGET')">IGET</a></li>
+            <li><a href="#how-it-works" onclick="showStorefront()">Buying guide</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#why-us" onclick="showStorefront()">About</a></li>
+            <li><a href="https://wa.me/917900862909" target="_blank" rel="noopener">Contact</a></li>
+            <li><a href="#faq" onclick="showStorefront()">FAQ</a></li>
+            <li><a href="#coverage" onclick="showStorefront()">Shipping</a></li>
+            <li><a href="#faq" onclick="showStorefront()">Refunds</a></li>
+            <li><a href="#top" onclick="showStorefront()">Privacy</a></li>
+            <li><a href="#top" onclick="showStorefront()">Terms</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Instant Ordering</h4>
+          <p style="margin-bottom:12px;">We accept all orders directly on WhatsApp for fastest delivery in Gurugram. Tap below to chat with our team and confirm your order in seconds.</p>
+          <a class="btn-primary" href="https://wa.me/917900862909?text=Hi%20Vape%20Shop%20Gurugram%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="popular-searches">
+        <strong style="color:var(--text-muted)">Popular searches:</strong>
+        Vape shop Gurgaon · Vape shop Gurugram · Vape store near me · Vape delivery Gurgaon · Buy vape Gurgaon · Disposable vapes Gurgaon · Elf Bar Gurgaon · Geek Bar Gurgaon · Lost Mary Gurgaon · Vaporesso Gurgaon · IQOS TEREA Gurgaon · IGET Gurgaon · Vape shop Cyber City · Vape shop DLF Phase 1 · Vape shop DLF Phase 2 · Vape shop DLF Phase 3 · Vape shop DLF Phase 4 · Vape shop DLF Phase 5 · Vape shop Golf Course Road · Vape shop MG Road Gurgaon · Vape shop Sohna Road · Vape shop Udyog Vihar · Vape shop Sector 29 · Vape shop Sector 43 · Vape shop Sector 46 · Vape shop Sector 56 · Vape shop Delhi NCR · Vape delivery Noida · Vape delivery Faridabad
+      </div>
+
+      <p style="font-size:12.5px;margin-bottom:12px;">
+        Nanem Vape Store is a genuine vape shop in Gurgaon (Gurugram) offering disposable vapes, vape pods, pod systems, Elf Bar, IGET, Juul pods and IQOS TEREA heated tobacco, with same-day vape delivery across Cyber City, DLF Phases 1–5, Golf Course Road, MG Road, Sohna Road, Udyog Vihar and Sectors 29, 43, 46 and 56, plus vape delivery across Delhi NCR, South Delhi, Noida and Faridabad.
+      </p>
+      <p style="font-size:12px;color:var(--text-dim);">
+        © 2026 Nanem Vape Store Gurugram. For 21+ adults only. Vaping contains nicotine, which is addictive.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating Live Chat WhatsApp Button -->
+  <a class="floating-wa" href="https://wa.me/917900862909?text=Hi%20Vape%20Shop%20Gurugram%2C%20I%20need%20help%20with%20an%20order." target="_blank" rel="noopener">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+    <div>
+      <small>LIVE CHAT</small>
+      WhatsApp
+    </div>
+  </a>
+
+  <script>
+    // =========================================================
+    // 1. PASTE YOUR HERO BANNER IMAGE URL BELOW
+    // =========================================================
+    const HERO_BG_IMAGE = "images/bannar main.png"; // Example: "images/hero-banner.jpg" or "https://..."
+
+    const WHATSAPP_NUMBER = "917900862909";
+
+    const heroEl = document.getElementById("heroSection");
+    if (HERO_BG_IMAGE) {
+      heroEl.style.backgroundImage = `url('${HERO_BG_IMAGE}')`;
+      heroEl.classList.add("has-image");
+    }
+
+    // =========================================================
+    // 2. PRODUCT CATALOG (ADD SINGLE IMAGE PATH IN `image: ""`)
+    // =========================================================
+    const BRAND_FILTERS = [
+      "All",
+      "Elf Bar Raya",
+      "Elf Bar TRIO",
+      "Elf Bar MoonNight",
+      "IGET",
+      "IQOS Terea",
+      "IQOS Iluma",
+      "Nasty Bar"
+    ];
+
+    const PRODUCTS = [
+      {
+        id: 1,
+        name: "Elf Bar Raya D3 Blue Razz ICE Mind – 25000",
+        brand: "Elf Bar",
+        series: "Elf Bar Raya",
+        category: "Disposable Vapes",
+        puffs: "25,000",
+        rating: "4.9",
+        price: 2300,
+        mrp: 2800,
+        discount: "-18%",
+        image: "images/image1.webp"
+      },
+      {
+        id: 2,
+        name: "Elf Bar Raya D3 Blackberry Cranberry – 25000",
+        brand: "Elf Bar",
+        series: "Elf Bar Raya",
+        category: "Disposable Vapes",
+        puffs: "25,000",
+        rating: "4.8",
+        price: 2300,
+        mrp: 2900,
+        discount: "-21%",
+        image: "images/image2.webp"
+      },
+      {
+        id: 3,
+        name: "Elf Bar Raya D3 Lemon Lime Ice – 25000",
+        brand: "Elf Bar",
+        series: "Elf Bar Raya",
+        category: "Disposable Vapes",
+        puffs: "25,000",
+        rating: "4.8",
+        price: 2300,
+        mrp: 2400,
+        discount: "-4%",
+        image: "images/image3.webp"
+      },
+      {
+        id: 4,
+        name: "Elf Bar TRIO 40000 Puffs – Peach Ice",
+        brand: "Elf Bar",
+        series: "Elf Bar TRIO",
+        category: "Disposable Vapes",
+        puffs: "40,000",
+        rating: "4.9",
+        price: 2700,
+        mrp: 2900,
+        discount: "-7%",
+        image: "images/image4.webp"
+      },
+      {
+        id: 5,
+        name: "Elf Bar TRIO 40000 Puffs – Blueberry Ice",
+        brand: "Elf Bar",
+        series: "Elf Bar TRIO",
+        category: "Disposable Vapes",
+        puffs: "40,000",
+        rating: "4.8",
+        price: 2700,
+        mrp: 2900,
+        discount: "-7%",
+        image: "images/image5.webp"
+      },
+      {
+        id: 6,
+        name: "Elf Bar TRIO 40000 Puffs – Strawberry Ice",
+        brand: "Elf Bar",
+        series: "Elf Bar TRIO",
+        category: "Disposable Vapes",
+        puffs: "40,000",
+        rating: "4.9",
+        price: 2700,
+        mrp: 2900,
+        discount: "-7%",
+        image: "images/image6.webp"
+      },
+      {
+        id: 7,
+        name: "Elf Bar TRIO 40000 Puffs – Mix Berry",
+        brand: "Elf Bar",
+        series: "Elf Bar TRIO",
+        category: "Disposable Vapes",
+        puffs: "40,000",
+        rating: "4.7",
+        price: 2700,
+        mrp: 2900,
+        discount: "-7%",
+        image: "images/image7.webp"
+      },
+      {
+        id: 8,
+        name: "Elf Bar TRIO 40000 Puffs – Blue Razz Ice",
+        brand: "Elf Bar",
+        series: "Elf Bar TRIO",
+        category: "Disposable Vapes",
+        puffs: "40,000",
+        rating: "4.9",
+        price: 2700,
+        mrp: 2900,
+        discount: "-7%",
+        image: "images/image8.webp"
+      },
+      {
+        id: 9,
+        name: "Elf Bar TRIO 40000 Puffs – Strawberry Kiwi",
+        brand: "Elf Bar",
+        series: "Elf Bar TRIO",
+        category: "Disposable Vapes",
+        puffs: "40,000",
+        rating: "4.8",
+        price: 2700,
+        mrp: 2900,
+        discount: "-7%",
+        image: "images/image9.webp"
+      },
+      {
+        id: 10,
+        name: "Elf Bar TRIO – Watermelon Bubblegum – 40k Puff",
+        brand: "Elf Bar",
+        series: "Elf Bar TRIO",
+        category: "Disposable Vapes",
+        puffs: "40,000",
+        rating: "4.8",
+        price: 2700,
+        mrp: 2900,
+        discount: "-7%",
+        image: "images/image10.webp"
+      },
+      {
+        id: 11,
+        name: "Elf Bar Trio – Lychee Juicy Peach – 40k Puffs",
+        brand: "Elf Bar",
+        series: "Elf Bar TRIO",
+        category: "Disposable Vapes",
+        puffs: "40,000",
+        rating: "4.9",
+        price: 2700,
+        mrp: 2900,
+        discount: "-7%",
+        image: "images/image11.webp"
+      },
+      {
+        id: 12,
+        name: "Elf Bar Trio – Peach Mango Watermelon – 40k Puffs",
+        brand: "Elf Bar",
+        series: "Elf Bar TRIO",
+        category: "Disposable Vapes",
+        puffs: "40,000",
+        rating: "4.9",
+        price: 2700,
+        mrp: 2900,
+        discount: "-7%",
+        image: "images/image12.webp"
+      },
+      {
+        id: 13,
+        name: "Elf Bar MoonNight 40000 Puffs – Double Apple",
+        brand: "Elf Bar",
+        series: "Elf Bar MoonNight",
+        category: "Disposable Vapes",
+        puffs: "40,000",
+        rating: "4.8",
+        price: 2650,
+        mrp: 2950,
+        discount: "-10%",
+        image: "images/image13.webp"
+      },
+      {
+        id: 14,
+        name: "Elf Bar MoonNight 40000 Puffs – Mango Ice",
+        brand: "Elf Bar",
+        series: "Elf Bar MoonNight",
+        category: "Disposable Vapes",
+        puffs: "40,000",
+        rating: "4.9",
+        price: 2650,
+        mrp: 2950,
+        discount: "-10%",
+        image: "images/image14.webp"
+      },
+      {
+        id: 15,
+        name: "IGET Bar Plus 6000 Puffs – Grape Ice",
+        brand: "IGET",
+        series: "IGET",
+        category: "Pod Systems",
+        puffs: "6,000",
+        rating: "4.8",
+        price: 1650,
+        mrp: 1950,
+        discount: "-15%",
+        image: "images/image15.webp"
+      },
+      {
+        id: 16,
+        name: "IGET Moon K5000 – Strawberry Watermelon Ice",
+        brand: "IGET",
+        series: "IGET",
+        category: "Disposable Vapes",
+        puffs: "5,000",
+        rating: "4.7",
+        price: 1500,
+        mrp: 1800,
+        discount: "-17%",
+        image: "images/image16.webp"
+      },
+      {
+        id: 17,
+        name: "IQOS TEREA Amber – 1 Carton (200 Sticks)",
+        brand: "IQOS",
+        series: "IQOS Terea",
+        category: "Nicotine Salts",
+        puffs: "200 Sticks",
+        rating: "4.9",
+        price: 4800,
+        mrp: 5400,
+        discount: "-11%",
+        image: "images/image17.webp"
+      },
+      {
+        id: 18,
+        name: "IQOS TEREA Purple Wave – 1 Carton (200 Sticks)",
+        brand: "IQOS",
+        series: "IQOS Terea",
+        category: "Nicotine Salts",
+        puffs: "200 Sticks",
+        rating: "4.9",
+        price: 4900,
+        mrp: 5500,
+        discount: "-11%",
+        image: "images/image18.webp"
+      },
+      {
+        id: 19,
+        name: "IQOS ILUMA i Prime – Obsidian Black Kit",
+        brand: "IQOS",
+        series: "IQOS Iluma",
+        category: "Vape Kits",
+        puffs: "Smartcore Induction",
+        rating: "5.0",
+        price: 11500,
+        mrp: 13000,
+        discount: "-12%",
+        image: "images/image19.webp"
+      },
+      {
+        id: 20,
+        name: "Nasty Bar DX20i 20000 Puffs – Watermelon Ice",
+        brand: "Nasty Bar",
+        series: "Nasty Bar",
+        category: "Disposable Vapes",
+        puffs: "20,000",
+        rating: "4.8",
+        price: 2200,
+        mrp: 2500,
+        discount: "-12%",
+        image: "images/image20.webp"
+      }
+    ];
+
+    const COVERAGE_ZONES = [
+      ["Vape Delivery in Gurugram", "Every sector, same day"],
+      ["Vape Delivery in DLF Phases", "South & West DLF Phases"],
+      ["Vape Delivery in DLF Phases", "All sectors + Greater DLF Phases"],
+      ["Vape Delivery in Sohna Road", "Sectors 14–89"],
+      ["Vape Delivery in Panchkula", "Indirapuram & Vaishali"],
+      ["Vape Delivery in Sector 43", "20–40 min · Silver Oaks · Beverly Park"],
+      ["Vape Delivery in Sector 54", "15–30 min · Sector 28 side"],
+      ["Vape Delivery in Sector 56", "15–35 min · Cyber City area"],
+      ["Vape Delivery in MG Road", "Walk-in — Crosspoint Mall, Sector 28"],
+      ["Vape Delivery in Sector 11", "Aralias · Magnolias · Belaire"],
+      ["Vape Delivery in Sector 28", "Office delivery, under 60 min"],
+      ["Vape Delivery in Golf Course Road", "Every high-rise"],
+      ["Vape Delivery in Golf Course Ext.", "Emaar · Ireo · M3M"],
+      ["Vape Delivery in Sohna Road", "Vatika City · Central Park"],
+      ["Vape Delivery in Golf Course Extension Road", "Metro Mall · Sahara Mall"],
+      ["Vape Delivery in Sector 29", "Leisure Valley · nightlife"],
+      ["Vape Delivery in Sector 43", "Central Park Resorts"],
+      ["Vape Delivery in Sector 45", "Vipul World · Uniworld"],
+      ["Vape Delivery in Sector 46", "Rosewood City side"],
+      ["Vape Delivery in Sector 47", "Malibu Towne side"],
+      ["Vape Delivery in Sector 50", "Nirvana Country"],
+      ["Vape Delivery in Sector 56", "Same-day, discreet"],
+      ["Vape Delivery in Sector 14", "Old Gurugram · Civil Hospital"],
+      ["Vape Delivery in Sector 15", "Old DLF Phases Road"],
+      ["Vape Delivery in Sector 31", "Signature Tower side"],
+      ["Vape Delivery in Udyog Vihar", "Office delivery, Phase 1–5"],
+      ["Vape Delivery in DLF Phases", "Phase 1 · 2 · 3"],
+      ["Vape Delivery in Galleria Market", "10-min delivery"],
+      ["Vape Delivery in South City", "South City 1 & 2"],
+      ["Vape Delivery in Palam Vihar", "Every block"],
+      ["Vape Delivery in Baani Square", "Sector 50 cluster"]
+    ];
+
+    const STORE_FAQS = [
+      ["01", "Where can I buy an authentic vape in Gurugram?", "You can order online via WhatsApp (+91 79008 62909) for same-day doorstep delivery across Gurugram or visit our store at Level 2, Crosspoint Mall, Sector 28, DLF Phase IV, Gurugram 122002."],
+      ["02", "Do you deliver disposable vapes near me?", "Yes. We provide same-day discreet delivery under 90 minutes across Sector 28, Sector 43, Sector 54, Sector 56, Golf Course Road, Golf Course Extension Road, Sohna Road, DLF Phases 1–5, Cyber City, MG Road, and Udyog Vihar."],
+      ["03", "Which is the best disposable vape brand in India?", "Elf Bar (Raya D3, TRIO 40K, MoonNight), Geek Bar Pulse, IGET, Vozol, Yuoto, Oxbar, and Nasty Bar are the most popular authentic brands in India, alongside IQOS ILUMA & TEREA heated tobacco sticks."],
+      ["04", "How do I order a vape on WhatsApp?", "Tap 'Buy' on any product or message +91 79008 62909 with your chosen brand, puff count, and flavour. Our team confirms stock immediately and dispatches your order in plain discreet packaging."],
+      ["05", "Is cash on delivery available?", "Yes, both Cash on Delivery (COD) and UPI on Delivery are available across Gurugram after you verify the authenticity scratch code on the sealed box."],
+      ["06", "Are your vapes genuine?", "100% genuine. Every device is directly imported, factory-sealed, and carries an official QR/scratch verification code that you can verify online before paying."]
+    ];
+
+    // =========================================================
+    // 3. STATE & RENDERING
+    // =========================================================
+    let activeBrand = "All";
+    let showAllProducts = false;
+
+    function waLink(message) {
+      return `https://wa.me/${8397843812}?text=${encodeURIComponent(message)}`;
+    }
+
+    function confirmAge() {
+      localStorage.setItem("vsg_age_ok", "1");
+      document.getElementById("ageGate").classList.add("hidden");
+    }
+    if (localStorage.getItem("vsg_age_ok") === "1") {
+      document.getElementById("ageGate").classList.add("hidden");
+    }
+
+    // Render Top-to-Bottom Stacked Brand Filters
+    function renderFilters() {
+      const wrap = document.getElementById("filterPills");
+      wrap.innerHTML = BRAND_FILTERS.map(brand => `
+        <button class="filter-pill ${activeBrand === brand ? "active" : ""}" onclick="filterByBrand('${brand}')">
+          ${brand}
+        </button>
+      `).join("");
+    }
+
+    function filterByBrand(brand) {
+      activeBrand = brand;
+      showAllProducts = false;
+      renderFilters();
+      renderProducts();
+    }
+
+    function filterByCategory(cat) {
+      activeBrand = "All";
+      document.getElementById("searchInput").value = "";
+      renderFilters();
+      renderProducts();
+    }
+
+    function toggleShowAll() {
+      showAllProducts = !showAllProducts;
+      renderProducts();
+    }
+
+    function renderProducts() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const filtered = PRODUCTS.filter(p => {
+        const matchBrand = activeBrand === "All" || p.series === activeBrand;
+        const matchQuery = !q || p.name.toLowerCase().includes(q) || p.series.toLowerCase().includes(q) || p.brand.toLowerCase().includes(q);
+        return matchBrand && matchQuery;
+      });
+
+      const limit = showAllProducts || activeBrand !== "All" || q ? filtered.length : 12;
+      const visible = filtered.slice(0, limit);
+
+      const grid = document.getElementById("productGrid");
+      if (!visible.length) {
+        grid.innerHTML = `<div style="grid-column:1/-1;background:var(--bg-card);border:1px solid var(--border);padding:24px;border-radius:12px;text-align:center;color:var(--text-muted);">No matching products found. Message us on WhatsApp (+91 79008 62909) for instant stock check.</div>`;
+      } else {
+        grid.innerHTML = visible.map(p => {
+          const orderMsg = `Hi Vape Shop Gurugram, I want to order:
+• ${p.name}
+• Price: ₹${p.price.toLocaleString("en-IN")}
+Please confirm same-day delivery.`;
+          return `
+            <article class="product-card">
+              <div class="product-img-box" onclick="openProductDetail(${p.id})">
+                <span class="discount-tag">${p.discount}</span>
+                ${
+                  p.image
+                    ? `<img src="${p.image}" alt="${p.name}" loading="lazy" />`
+                    : `<div class="img-slot-placeholder">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+                        <span>Single Image Slot #${p.id}</span>
+                      </div>`
+                }
+              </div>
+
+              <div class="product-body">
+                <div class="product-meta-row">
+                  <span>${p.series}</span>
+                  <span class="rating-badge">★ ${p.rating}</span>
+                </div>
+
+                <h3 class="product-name" onclick="openProductDetail(${p.id})">${p.name}</h3>
+
+                <div class="product-price-row">
+                  <span class="price-now">₹${p.price.toLocaleString("en-IN")}</span>
+                  <span class="price-old">₹${p.mrp.toLocaleString("en-IN")}</span>
+                </div>
+
+                <div class="product-actions">
+                  <a class="btn-buy-card" href="${waLink(orderMsg)}" target="_blank" rel="noopener">
+                    Buy
+                  </a>
+                  <button class="btn-specs-card" onclick="openProductDetail(${p.id})">Specs</button>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      const showMoreWrap = document.getElementById("showMoreWrap");
+      const showMoreBtn = document.getElementById("showMoreBtn");
+      if (activeBrand !== "All" || q) {
+        showMoreWrap.style.display = "none";
+      } else {
+        showMoreWrap.style.display = "block";
+        showMoreBtn.textContent = showAllProducts ? "Show fewer products" : "Show more products (34 left)";
+      }
+    }
+
+    // =========================================================
+    // 4. INDIVIDUAL PRODUCT DESCRIPTION PAGE (MATCHES SCREENSHOT)
+    // =========================================================
+    function openProductDetail(id) {
+      const p = PRODUCTS.find(item => item.id === id);
+      if (!p) return;
+
+      const orderMsg = `Hi Vape Shop Gurugram, I want to order:
+• ${p.name}
+• Price: ₹${p.price.toLocaleString("en-IN")}
+Please share availability & same-day delivery time.`;
+      const related = PRODUCTS.filter(item => item.id !== p.id && (item.brand === p.brand || item.category === p.category)).slice(0, 4);
+
+      const pdpFaqs = [
+        [`Is ${p.name} authentic?`, `Yes, 100% authentic. Every ${p.name} unit arrives factory-sealed with an official scratch-off security code you can verify online prior to payment.`],
+        [`How fast is delivery?`, `Same-day discreet delivery across Gurugram, DLF Phases 1–5, Golf Course Road, Sector 28, Sector 56, and Sohna Road — typically within 60–90 minutes.`],
+        [`What payment methods are accepted?`, `We accept Cash on Delivery (COD), UPI on Delivery, Cards, and Bank Transfer after you verify the sealed box.`],
+        [`How do I use ${p.name}?`, `Remove the silicone mouthpiece plug and bottom airflow sticker (if present), then inhale gently from the mouthpiece. Recharge via Type-C when needed.`],
+        [`Do you offer replacements for defective units?`, `Yes. Please record a quick unboxing/first-puff video upon delivery; any verified DOA (dead on arrival) unit is replaced free of charge.`]
+      ];
+
+      document.getElementById("pdpContent").innerHTML = `
+        <div class="pdp-hero">
+          <div class="pdp-img-wrap">
+            ${
+              p.image
+                ? `<img src="${p.image}" alt="${p.name}" />`
+                : `<div class="img-slot-placeholder">
+                    <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+                    <span>Product Image #${p.id}</span>
+                  </div>`
+            }
+          </div>
+
+          <div class="pdp-info">
+            <span class="age-badge" style="margin-bottom:4px;">${p.series} · ★ ${p.rating}</span>
+            <h1>${p.name}</h1>
+
+            <div class="pdp-price-bar">
+              <span class="pdp-price">₹${p.price.toLocaleString("en-IN")}</span>
+              <span class="pdp-mrp">₹${p.mrp.toLocaleString("en-IN")}</span>
+              <span class="pdp-save">${p.discount} OFF</span>
+            </div>
+
+            <p style="color:var(--text-muted);font-size:14px;margin-bottom:20px;">
+              100% authentic ${p.brand} (${p.series}) with scratch-code verification. Ready for same-day discreet delivery in Gurugram with Cash or UPI on delivery.
+            </p>
+
+            <a class="btn-primary" style="width:100%;max-width:340px;padding:14px 20px;font-size:15px;" href="${waLink(orderMsg)}" target="_blank" rel="noopener">
+              Order Now on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <h2 class="pdp-section-title">Specifications</h2>
+        <table class="specs-table">
+          <tr><td>Brand</td><td>${p.brand}</td></tr>
+          <tr><td>Category</td><td>${p.series}</td></tr>
+          <tr><td>Puff count</td><td>${p.puffs}</td></tr>
+          <tr><td>Battery</td><td>Built-in rechargeable</td></tr>
+          <tr><td>Nicotine</td><td>Nic-salt (varies by SKU)</td></tr>
+          <tr><td>Availability</td><td style="color:var(--emerald)">In stock — same-day dispatch</td></tr>
+          <tr><td>Delivery</td><td>Gurugram, DLF Phases, Sohna Road, Panchkula</td></tr>
+          <tr><td>Payment</td><td>COD, UPI, Card, Bank transfer</td></tr>
+        </table>
+
+        <h2 class="pdp-section-title">Ingredients &amp; contents</h2>
+        <div class="ingredients-box">
+          <div class="ingredients-grid">
+            <div>• Vegetable glycerin (VG) — pharmaceutical grade</div>
+            <div>• Propylene glycol (PG) — pharmaceutical grade</div>
+            <div>• Food-grade flavourings</div>
+            <div>• Nicotine salt e-liquid — strength varies by SKU</div>
+            <div>• Pre-filled, sealed tank — no refilling required</div>
+            <div>• Built-in rechargeable battery, mesh coil</div>
+          </div>
+          <div class="ingredients-note">
+            Exact composition varies by flavour and SKU — the printed box label is the authoritative source. Contains nicotine, which is addictive. Adults 21+ only.
+          </div>
+        </div>
+
+        <div class="pros-cons-grid">
+          <div class="pc-card">
+            <h3>Pros</h3>
+            <ul>
+              <li>✓ 100% authentic — scratch-code verified</li>
+              <li>✓ Same-day WhatsApp delivery across Gurugram</li>
+              <li>✓ Cash on delivery, UPI and card accepted</li>
+              <li>✓ Discreet, unbranded packaging</li>
+            </ul>
+          </div>
+
+          <div class="pc-card">
+            <h3>Considerations</h3>
+            <ul>
+              <li>· Ships only within India</li>
+              <li>· Available to adults 21+ only</li>
+            </ul>
+          </div>
+        </div>
+
+        <h2 class="pdp-section-title">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          ${pdpFaqs.map(([q, a], idx) => `
+            <div class="faq-item ${idx === 0 ? "open" : ""}">
+              <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+                <span>${q}</span>
+                <span>⌄</span>
+              </button>
+              <div class="faq-a">${a}</div>
+            </div>
+          `).join("")}
+        </div>
+
+        <h2 class="pdp-section-title">Related Products</h2>
+        <p style="font-size:13px;color:var(--text-muted);margin-bottom:14px;">More from ${p.brand} in Gurugram</p>
+        <div class="product-grid">
+          ${related.map(r => `
+            <article class="product-card" onclick="openProductDetail(${r.id})">
+              <div class="product-img-box">
+                ${
+                  r.image
+                    ? `<img src="${r.image}" alt="${r.name}" loading="lazy" />`
+                    : `<div class="img-slot-placeholder"><span>Image #${r.id}</span></div>`
+                }
+              </div>
+              <div class="product-body">
+                <div class="product-meta-row"><span>${r.series}</span><span class="rating-badge">★ ${r.rating}</span></div>
+                <h3 class="product-name">${r.name}</h3>
+                <div class="product-price-row">
+                  <span class="price-now">₹${r.price.toLocaleString("en-IN")}</span>
+                  <span class="price-old">₹${r.mrp.toLocaleString("en-IN")}</span>
+                </div>
+              </div>
+            </article>
+          `).join("")}
+        </div>
+      `;
+
+      document.getElementById("storefrontView").classList.add("hidden");
+      document.getElementById("productDetailView").classList.add("active");
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+
+    function showStorefront() {
+      document.getElementById("productDetailView").classList.remove("active");
+      document.getElementById("storefrontView").classList.remove("hidden");
+    }
+
+    // =========================================================
+    // 5. COVERAGE, STORE FAQS, NEWSLETTER & LIVE COUNTDOWN
+    // =========================================================
+    function renderCoverage() {
+      document.getElementById("coverageGrid").innerHTML = COVERAGE_ZONES.map(([zone, sub]) => `
+        <a class="coverage-item" href="${waLink(`Hi Vape Shop Gurugram, I need ${zone} (${sub}).`)}" target="_blank" rel="noopener">
+          <div>
+            <strong>${zone}</strong>
+            <span>${sub}</span>
+          </div>
+          <span style="color:var(--emerald);font-weight:700;font-size:12px;">Order →</span>
+        </a>
+      `).join("");
+    }
+
+    function renderFaqs() {
+      document.getElementById("faqList").innerHTML = STORE_FAQS.map(([num, q, a], idx) => `
+        <div class="faq-item ${idx === 0 ? "open" : ""}">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+            <span><span class="faq-num">${num}</span>${q}</span>
+            <span>⌄</span>
+          </button>
+          <div class="faq-a">${a}</div>
+        </div>
+      `).join("");
+    }
+
+    function subscribeInnerCircle(e) {
+      e.preventDefault();
+      const email = document.getElementById("innerEmail").value.trim();
+      if (!email) return;
+      window.open(waLink(`Hi Vape Shop Gurugram, add ${email} to the Inner Circle for private drops & member pricing.`), "_blank");
+      document.getElementById("innerEmail").value = "";
+    }
+
+    // Live Flash Sale Countdown Timer (Starts at 11h 59m 54s)
+    let remainingSeconds = 11 * 3600 + 59 * 60 + 54;
+    function updateCountdown() {
+      if (remainingSeconds <= 0) remainingSeconds = 12 * 3600;
+      const h = String(Math.floor(remainingSeconds / 3600)).padStart(2, "0");
+      const m = String(Math.floor((remainingSeconds % 3600) / 60)).padStart(2, "0");
+      const s = String(remainingSeconds % 60).padStart(2, "0");
+
+      document.getElementById("cdHours").textContent = h;
+      document.getElementById("cdMins").textContent = m;
+      document.getElementById("cdSecs").textContent = s;
+      document.getElementById("miniTimer").textContent = `${h}:${m}:${s}`;
+      remainingSeconds--;
+    }
+
+    // Initialize immediately on load
+    renderFilters();
+    renderProducts();
+    renderCoverage();
+    renderFaqs();
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>

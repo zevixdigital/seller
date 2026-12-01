@@ -133,8 +133,14 @@
     .offer-strip {
       background: linear-gradient(90deg, #092c20 0%, #123b2c 50%, #092c20 100%);
       border-bottom: 1px solid rgba(16, 185, 129, 0.28);
-      padding: 8px 0;
-      font-size: 12.5px;
+      padding: 6px 0;
+      font-size: 11px;
+    }
+    @media (min-width: 651px) {
+      .offer-strip {
+        padding: 8px 0;
+        font-size: 12.5px;
+      }
     }
     .offer-strip-inner {
       display: flex;
@@ -177,18 +183,24 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 64px;
-      gap: 12px;
+      height: 54px;
+      gap: 8px;
+    }
+    @media (min-width: 651px) {
+      .header-inner {
+        height: 64px;
+        gap: 12px;
+      }
     }
     .brand-logo {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
     }
     .brand-mark {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
       background: linear-gradient(135deg, #10b981, #065f46);
       display: flex;
       align-items: center;
@@ -196,18 +208,33 @@
       color: #fff;
       flex-shrink: 0;
     }
+    @media (min-width: 651px) {
+      .brand-mark {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+      }
+    }
     .brand-title {
-      font-size: 17px;
+      font-size: 15px;
       font-weight: 800;
       letter-spacing: 0.01em;
       color: var(--gold);
       line-height: 1.1;
     }
     .brand-sub {
-      font-size: 11px;
+      font-size: 10px;
       color: var(--text-muted);
       letter-spacing: 0.06em;
       text-transform: uppercase;
+    }
+    @media (min-width: 651px) {
+      .brand-title {
+        font-size: 17px;
+      }
+      .brand-sub {
+        font-size: 11px;
+      }
     }
     .header-nav {
       display: none;
@@ -1276,14 +1303,7 @@
 </head>
 <body>
 
-   <!-- Top Utility Bar -->
-  <div class="top-utility">
-    <div class="container top-utility-inner">
-      <span>RAPID DELIVERY</span>
-      <span>SAME-DAY GURUGRAM DELIVERY</span>
-      <a href="https://wa.me/918397843812?text=Hi%20Vape%20Shop%20Gurugram%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">+91 83978 43812</a>
-    </div>
-  </div>
+
 
   <!-- Urgency Offer Bar -->
   <div class="offer-strip">
